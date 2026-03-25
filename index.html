@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy 6 Months!</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #ff9a9e 0%, #fecfef 100%);
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            overflow: hidden;
+        }
+
+        .container {
+            background: rgba(255, 255, 255, 0.2);
+            backdrop-filter: blur(10px);
+            border-radius: 20px;
+            padding: 40px;
+            text-align: center;
+            box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.37);
+            border: 1px solid rgba(255, 255, 255, 0.18);
+            width: 80%;
+            max-width: 400px;
+            z-index: 10;
+        }
+
+        h1 { color: #d63384; font-size: 2rem; }
+        p { color: #444; line-height: 1.6; font-size: 1.1rem; }
+
+        .btn-group { margin-top: 20px; display: flex; flex-direction: column; gap: 10px; }
+
+        button {
+            padding: 12px;
+            border: none;
+            border-radius: 50px;
+            background: #d63384;
+            color: white;
+            font-weight: bold;
+            cursor: pointer;
+            transition: transform 0.2s;
+        }
+
+        button:hover { transform: scale(1.05); background: #b02a6b; }
+
+        /* Floating Hearts Animation */
+        .heart {
+            position: absolute;
+            color: rgba(214, 51, 132, 0.3);
+            font-size: 20px;
+            animation: float 6s infinite linear;
+            bottom: -50px;
+        }
+
+        @keyframes float {
+            0% { transform: translateY(0) rotate(0deg); opacity: 1; }
+            100% { transform: translateY(-110vh) rotate(360deg); opacity: 0; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>Happy 6th Month Anniversary ❤️‍🔥💓 my JAN E MAN! 💍💋❤️</h1>
+        <p>6 maheny pehly us raat mne jo aap sy apni feelings express kri thin us ka main aaj tk shukr ada krta hun k mene us raat sahi faisla kiya tha 🌙✨💖. Thank you for every smile, every late-night chat, and every memory we've built together. I always see you as my wife 💍❤️.</p>
+        <p><i>"Aap meri zindagi ka wo hissa hain jin ko main kabhi khud sy juda nhi hony dunga aap hi mere dil ki pehli,sachi aur aakhri muhabbat hain ✨🦢✨."</i></p>
+        
+        <div class="btn-group">
+            <button onclick="alert('Main aap sy wada krta hun k main apni poori zindagi main aapky saath loyal rahunga aur kabhi bhi aapki kahi hui baat ko mna nhi krunga aapky har fairsly main saath dunga. ❤️')">My Promise to You</button>
+            <button onclick="alert('aapko yaad hy wo raat jb hum mily thy aapky ghar? wohi meri zindagi ki sb sy haseen raat thi.jb hum ek doosry sy booht qarreeb thy🥲🥲🥲  ✨')">A Special Memory</button>
+            <button onclick="document.querySelector('h1').innerText = 'I LOVE YOU FOREVER MERI JAN E MAN!'">Click for a Surprise</button>
+        </div>
+    </div>
+
+    <script>
+        function createHeart() {
+            const heart = document.createElement('div');
+            heart.classList.add('heart');
+            heart.innerHTML = '❤️';
+            heart.style.left = Math.random() * 100 + 'vw';
+            heart.style.animationDuration = Math.random() * 3 + 3 + 's';
+            document.body.appendChild(heart);
+            setTimeout(() => heart.remove(), 6000);
+        }
+        setInterval(createHeart, 500);
+    </script>
+</body>
+</html>
